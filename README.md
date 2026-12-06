@@ -1,2 +1,8 @@
-# Linea
-A basic website for college constructed with css and html
+<header>
+  <h1>Linea</h1>
+  <p>Website about construction</p>
+</header>
+
+<main>
+  <p>A basic Website for college project</p>
+</main>
